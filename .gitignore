@@ -1,0 +1,19 @@
+# Ambiente virtual da aplicação
+/Nuvem/minha-app-cloud/venv/
+/Nuvem/minha-app-cloud/.venv/
+
+# Arquivos temporários Python
+**/__pycache__/
+*.py[cod]
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
