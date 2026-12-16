@@ -5,3 +5,4 @@ def test_health_endpoint():
  resp = client.get("/health")
  assert resp.status_code == 200
  assert resp.get_json()["status"] == "ok"
+ assert resp.get_json()["aluno_id"] == "aluno-2319"
